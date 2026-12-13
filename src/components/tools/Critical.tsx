@@ -157,7 +157,7 @@ function Sofa() {
             ) : (
               <Num label="Urine output" value={s.uoDay} onChange={set('uoDay')} step={50} unit="mL/day" />
             )}
-            {mode === 'v2' && <div className="mt-2"><Toggle label="Kidney replacement therapy" hint="Or meets criteria: K ≥6.0, or pH ≤7.20 with HCO₃ ≤12" on={s.rrt} onChange={set('rrt')} /></div>}
+            {mode === 'v2' && <div className="mt-2"><Toggle label="Kidney replacement therapy" hint="Or meets criteria: creatinine >1.2 mg/dL or urine <0.3 mL/kg/h for >6 h, plus K ≥6.0 or pH ≤7.20 with HCO₃ ≤12" on={s.rrt} onChange={set('rrt')} /></div>}
           </fieldset>
           <Slider label="Known baseline SOFA" value={s.baseline} min={0} max={10} onChange={set('baseline')} hint="Assume 0 unless pre-existing organ dysfunction is known." />
         </div>
