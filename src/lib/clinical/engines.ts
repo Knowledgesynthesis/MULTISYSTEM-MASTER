@@ -599,7 +599,8 @@ function explainHour(a: DkaLabs, b: DkaLabs, o: DkaOrder, p: DkaPreset): string 
   if (o.rate + o.bolus > 0) why.push('fluid restores renal clearance of glucose and ketones');
   if (o.dextrose > 0) why.push('dextrose lets insulin keep clearing ketones without hypoglycemia');
   if (b.cl - a.cl > 1.5) why.push('chloride is rising (saline load, urinary ketoanion loss): HCO₃ lags the ketone fall');
-  return `${parts.join(', ')}. ${why.length ? why.join('; ') + '.' : ''}`;
+  const w = why.join('; ');
+  return `${parts.join(', ')}. ${w ? w[0].toUpperCase() + w.slice(1) + '.' : ''}`;
 }
 
 /** What to do this hour, per the sourced guideline. */
