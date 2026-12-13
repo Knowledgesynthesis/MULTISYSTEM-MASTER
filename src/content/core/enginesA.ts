@@ -2,7 +2,7 @@ import type { Source } from '../types';
 
 /** Sources for the three flagship engines (septic shock, DKA/HHS, acid-base). */
 export const SOURCES: Source[] = [
-  { id: 'ea-ssc-2026', label: 'SSC adults 2026: Prescott HC et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock in adults 2026. Crit Care Med', year: 2026, url: 'https://doi.org/10.1097/CCM.0000000000007075', note: 'read via the SCCM recommendation summary and secondary summaries; full text not accessible' },
+  { id: 'ea-ssc-2026', label: 'SSC adults 2026: Prescott HC et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026. Intensive Care Med 2026;52:863-936 (co-published in Crit Care Med)', year: 2026, url: 'https://doi.org/10.1007/s00134-026-08361-1', note: 'full text read' },
   { id: 'ea-ssc-2021', label: 'SSC adults 2021: Evans L et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2021. Intensive Care Med 2021;47:1181-1247', year: 2021, url: 'https://doi.org/10.1007/s00134-021-06506-y' },
   { id: 'ea-ssc-peds-2026', label: 'SSC children 2026: Weiss SL et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children 2026 (executive summary). Pediatr Crit Care Med', year: 2026, url: 'https://doi.org/10.1097/PCC.0000000000003927', note: 'executive summary (accepted manuscript)' },
   { id: 'ea-ssc-peds-2020', label: 'SSC children 2020: Weiss SL et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children. Pediatr Crit Care Med 2020;21:e52-e106', year: 2020, url: 'https://doi.org/10.1097/PCC.0000000000002198', note: 'abstract; superseded by 2026' },
@@ -24,13 +24,13 @@ export const SOURCES: Source[] = [
 ];
 
 export const NOT_CONFIRMED: string[] = [
-  'Shock sim: SSC adults 2026 full text not accessible. Read via the SCCM summary. The hydrocortisone dose (200 mg/day) and its trigger (norepinephrine ≥0.25 µg/kg/min ≥4 h) and vasopressin 0.03 U/min come from the 2021 guideline text.',
+  'Shock sim: SSC 2026 gives no hydrocortisone dose or trigger and no vasopressin dose. The sim uses hydrocortisone 200 mg/day (what 90% of the 2026 panel use), the 2021 steroid trigger (norepinephrine ≥0.25 µg/kg/min for ≥4 h) as a prompt only, and vasopressin 0.03 U/min from 2021 and VASST.',
   'Shock sim: SSC children 2026 read as executive summary only. Neither 2020 nor 2026 gives a MAP target for children; the sim uses Phoenix MAP >48 mm Hg (age 5–<12 y) as the hypotension cut-off.',
   "Shock sim: grading windows 'vasopressor within 1 h of persistent hypotension', 'MAP at target by 2 h' and 'repeat lactate within 4 h' are app conventions, not guideline numbers.",
   'Shock sim and DKA engine: every modeled vital sign, lactate, glucose, ketone, potassium and fluid response is an illustrative model, not trial data.',
   'DKA engine: ADA 2024 Figure 2 diagnostic criteria read via a secondary summary; the body text was read in the Diabetologia copy.',
   'DKA engine: ISPAD 2022 read in the official Spanish and Portuguese translations. Body text defers insulin at K <3.5 mmol/L; a summary box says <3.0. The engine uses 3.5.',
-  'DKA engine: ISPAD 2026 (published December 2026) read as abstract only; pediatric numbers stay on ISPAD 2022 until the full text is checked.',
+  'DKA engine: ISPAD 2026 (published December 2026) read as abstract only; the publisher site blocks automated access. Pediatric numbers stay on ISPAD 2022 until the full text is checked.',
   'Acid-base: Berend 2014 full text not accessible; compensation rules checked in Merck Manual and Kidney360 2022. Delta-ratio bands (<0.4, 0.4–0.8, 0.8–2, >2) via a secondary summary.',
   'Acid-base map: bands are computed from the sourced compensation rules (with ±1–2 margins), not copied from a published nomogram.',
 ];

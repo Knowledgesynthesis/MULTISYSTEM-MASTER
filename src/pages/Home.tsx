@@ -11,6 +11,7 @@ import { TopicIcon } from '@/components/ui/TopicIcon';
 
 const CHANGED = [
   'SOFA-2 (JAMA 2025) rescored the organs, and new Surviving Sepsis guidelines for adults and children came out in 2026.',
+  'Surviving Sepsis 2026 still suggests steroids and vasopressin in septic shock but no longer gives a dose or a norepinephrine trigger for either.',
   'Phoenix criteria (2024) define pediatric sepsis by organ dysfunction, replacing the 2005 SIRS-based definitions.',
   'The 2024 hyperglycemic crises consensus counts glucose ≥200 mg/dL or known diabetes, so euglycemic DKA meets criteria.',
   'HIV guidance (May 2026): start PCP prophylaxis only when CD4 is below 200.',
