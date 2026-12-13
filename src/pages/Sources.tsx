@@ -4,20 +4,26 @@ import { Button } from '@/components/ui/Button';
 
 export default function Sources() {
   const reset = useProgress((s) => s.reset);
-  const sorted = [...SOURCES].sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
-  const partial = SOURCES.filter((s) => s.note).length;
+  // the same paper can be cited by several sections under different ids; list it once
+  const byUrl = new Map<string, (typeof SOURCES)[number]>();
+  for (const s of SOURCES) {
+    const prev = byUrl.get(s.url);
+    if (!prev || (prev.note && !s.note)) byUrl.set(s.url, s);
+  }
+  const sorted = [...byUrl.values()].sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
+  const partial = sorted.filter((s) => s.note).length;
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
         <h1 className="text-2xl font-bold">Sources and how they were checked</h1>
-        <p className="mt-1 text-muted-foreground">Formulas, definitions, regulations, cases and guidance were checked against the primary text (eCFR, Federal Register, court opinions, CDC, USPSTF, Cochrane, reporting-guideline papers, AMA Code) in December 2026. Every fact links to its source. An asterisk marks one of the {partial} sources read only as an abstract or summary.</p>
+        <p className="mt-1 text-muted-foreground">Criteria, thresholds, doses and formulas were checked in December 2026 against the guideline, consensus paper, original study or FDA label they come from (Surviving Sepsis, ADA/ISPAD, ACR/EULAR, AHA, DHHS HIV panels, CDC, IDSA, ATS, EXTRIP, poison-centre consensus). Every fact links to its source. An asterisk marks one of the {partial} sources read only as an abstract, summary or secondary quote.</p>
       </div>
       <section className="rounded-2xl border border-amber-500/40 bg-amber-500/5 p-4">
         <h2 className="font-semibold">Not confirmed in full text</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">{NOT_CONFIRMED.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
       <section>
-        <h2 className="mb-2 font-semibold">{SOURCES.length} sources</h2>
+        <h2 className="mb-2 font-semibold">{sorted.length} sources</h2>
         <ul className="divide-y rounded-2xl border">
           {sorted.map((s) => (
             <li key={s.id} className="flex items-start gap-3 p-3 text-sm">

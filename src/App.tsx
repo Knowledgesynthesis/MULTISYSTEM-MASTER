@@ -14,9 +14,8 @@ const Sources = lazy(() => import('@/pages/Sources'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
 
 const OLD: [string, string][] = [
-  ['/stats', '/learn/tests'], ['/biostatistics', '/learn/tests'], ['/study-design', '/learn/design'], ['/epidemiology', '/learn/measures'],
-  ['/ethics', '/learn/consent'], ['/hipaa', '/learn/privacy'], ['/safety', '/learn/safety'], ['/quality', '/learn/safety'],
-  ['/public-health', '/learn/outbreaks'], ['/assessment', '/practice'], ['/glossary', '/flashcards'], ['/settings', '/sources'],
+  ['/sepsis', '/learn/sepsis'], ['/dka-hhs', '/learn/dka'], ['/dka', '/learn/dka'], ['/autoimmune', '/learn/sle'],
+  ['/infections', '/learn/hiv'], ['/toxicology', '/learn/toxidromes'], ['/dermatology', '/learn/scar'], ['/assessment', '/practice'],
 ];
 
 export default function App() {

@@ -721,9 +721,9 @@ function OsmGapTool() {
       <div className="mt-3">
         <Verdict tone={tone} title={`Osmolal gap ${gap.toFixed(0)}, anion gap ${ag.toFixed(0)}`}>
           {gap > 10
-            ? 'Unmeasured osmoles are present: consider methanol, ethylene glycol, isopropanol, diethylene glycol and propylene glycol, and block alcohol dehydrogenase on clinical grounds rather than waiting for a level.'
+            ? 'Unmeasured osmoles are likely: consider methanol, ethylene glycol, isopropanol, diethylene glycol and propylene glycol, and block alcohol dehydrogenase on clinical grounds rather than waiting for a level. Ketoacidosis, lactic acidosis and kidney failure also widen the gap, usually less.'
             : ag > 20
-              ? 'A closed osmolal gap with a wide anion gap is the late presentation: the parent alcohol has already become acid. A normal gap excludes nothing — it was -2 ± 6 mOsm in 305 adults.'
+              ? 'A closed osmolal gap with a wide anion gap is the late presentation: the parent alcohol has already become acid. A normal gap excludes nothing: it was -2 ± 6 mOsm in 305 adults.'
               : 'Both gaps are unremarkable, which still does not exclude ingestion: the reference range is wide and shifts with the equation used.'}
         </Verdict>
       </div>

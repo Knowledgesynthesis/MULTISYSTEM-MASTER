@@ -11,10 +11,10 @@ export default defineConfig({
       injectRegister: null, // registered in UpdateBanner via useRegisterSW
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'BioEthics & Population Lab',
-        short_name: 'BioEthics & Population Lab',
-        description: 'Biostatistics, epidemiology, patient safety, ethics and health law, taught with interactive tools and checked against primary sources.',
-        theme_color: '#4f46e5',
+        name: 'Multisystem Master',
+        short_name: 'Multisystem Master',
+        description: 'Sepsis, DKA, autoimmune disease, infections, toxicology and systemic skin signs: interactive and checked against primary sources.',
+        theme_color: '#0f766e',
         background_color: '#0b1220',
         display: 'standalone',
         start_url: '/',

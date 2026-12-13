@@ -1,4 +1,3 @@
-/* eslint-disable react-refresh/only-export-components */
 import type { ReactElement } from 'react';
 import ShockSim from '@/components/engines/a/ShockSim';
 import DkaEngine from '@/components/engines/a/DkaEngine';

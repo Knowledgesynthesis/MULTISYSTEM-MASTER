@@ -10,15 +10,13 @@ import { Ring } from '@/components/ui/Ring';
 import { TopicIcon } from '@/components/ui/TopicIcon';
 
 const CHANGED = [
-  'HIPAA right of access: 15 days instead of 30 from July 19, 2027, with free inspection and copies sent to a personal health app.',
-  'Joint Commission National Performance Goals replaced the Patient Safety Goals in January 2026.',
-  'Medical aid in dying is now legal in 13 states and DC, with Delaware, New York and Illinois added in 2026.',
-  'The US lost measles elimination status in 2026 after 6,943 cases this year.',
-  'CONSORT 2025 (30 items), SPIRIT 2025 and Core GRADE replace their older versions.',
-  'Breast screening starts at 40, every 2 years to 74 (USPSTF 2024).',
+  'SOFA-2 (JAMA 2025) rescored the organs, and new Surviving Sepsis guidelines for adults and children came out in 2026.',
+  'Phoenix criteria (2024) define pediatric sepsis by organ dysfunction, replacing the 2005 SIRS-based definitions.',
+  'The 2024 hyperglycemic crises consensus counts glucose ≥200 mg/dL or known diabetes, so euglycemic DKA meets criteria.',
+  'HIV guidance (May 2026): start PCP prophylaxis only when CD4 is below 200.',
+  'Avacopan: the FDA proposed withdrawing approval in April 2026, and the ADVOCATE trial was retracted in June 2026.',
+  'Dupilumab was approved for bullous pemphigoid in June 2025, and Duke-ISCVID 2023 replaced the modified Duke criteria.',
 ];
-
-
 
 export default function Home() {
   const p = useProgress();
@@ -33,8 +31,8 @@ export default function Home() {
         <div className="absolute -right-12 -top-12 h-52 w-52 rounded-full bg-primary/10" />
         <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center">
           <div className="min-w-0 flex-1">
-            <h1 className="text-3xl font-bold tracking-tight">BioEthics &amp; Population Lab</h1>
-            <p className="mt-2 max-w-xl text-muted-foreground">Biostatistics, epidemiology, evidence, patient safety, ethics and health law, built around things you can move and test. Every rule links to its source.</p>
+            <h1 className="text-3xl font-bold tracking-tight">Multisystem Master</h1>
+            <p className="mt-2 max-w-xl text-muted-foreground">Sepsis and shock, DKA and acid-base, autoimmune disease and vasculitis, infections, toxicology and the skin as a systemic clue. Run the simulators, read the tracings, work the cases. Every number links to its source.</p>
             <div className="mt-4 flex flex-wrap gap-2">
               <Link to={`/learn/${next.id}`} className="inline-flex items-center gap-1 rounded-xl bg-primary px-4 py-2 font-medium text-primary-foreground">{overall > 0 ? 'Continue' : 'Start'}: {next.name} <ArrowRight className="h-4 w-4" /></Link>
               <Link to="/practice" className="inline-flex items-center gap-1 rounded-xl border px-4 py-2 font-medium">Quiz me</Link>

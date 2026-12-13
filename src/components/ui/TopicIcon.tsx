@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 
 /** Icon names topics may use. */
-export const ICONS: Record<string, LucideIcon> = {
+const ICONS: Record<string, LucideIcon> = {
   Activity, Baby, BookOpenCheck, Brain, Bug, Droplets, FlaskConical, GitBranch, Hand, Heart, HeartPulse, Layers, Microscope,
   Pill, Shield, Skull, Sun, Thermometer, Wind, Wine, Zap, ScanSearch, Syringe, Flame,
 };
