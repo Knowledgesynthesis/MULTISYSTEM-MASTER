@@ -1,124 +1,35 @@
 # Multisystem Master
 
-An interactive, evidence-based educational app for mastering multisystem diseases. Built for medical professionals to develop integrated clinical reasoning across organ systems.
+Sepsis and shock, DKA/HHS and acid-base, autoimmune disease and vasculitis, infections, toxicology, and the skin as a systemic clue. Each topic is built around tools you can move: a shock simulator, a DKA treatment engine, an acid-base interpreter, an acetaminophen nomogram, generated toxic ECG strips, an HIV course timeline, skin-layer cross-sections, criteria scorers and decision pathways. Every criterion, threshold, dose and formula links to the guideline, consensus paper, trial or FDA label it comes from.
 
-## Features
+Live: https://multisystem-master.vercel.app
 
-- **Interactive Disease Modules**: Sepsis, DKA/HHS, Autoimmune Diseases, Infections, Toxicology, and Dermatology
-- **Clinical Simulators**: Real-time sepsis and DKA management simulators with physiologic feedback
-- **Synthetic Cases**: Practice integrated reasoning with realistic clinical scenarios
-- **Assessment Tools**: MCQ-based quizzes with detailed rationales
-- **Mobile-First Design**: Responsive interface optimized for all devices
-- **Dark Mode**: Eye-friendly dark theme enabled by default
-- **Offline Capable**: Service worker implementation for offline access
+## What is inside
 
-## Tech Stack
+| Pillar | Topics |
+| --- | --- |
+| Critical physiology | Sepsis and shock (SOFA-2, Sepsis-3, SSC 2026), pediatric sepsis (Phoenix, febrile infant), DKA and HHS, acid-base |
+| Immune and vasculitis | SLE, rheumatoid arthritis, vasculitis (ANCA, GCA), Kawasaki disease and MIS-C |
+| Infections | HIV, tuberculosis, meningitis, pneumonia, sexually transmitted infections, endocarditis |
+| Toxicology | Toxidromes and antidotes, acetaminophen and salicylate, toxic alcohols and withdrawal, cardiotoxic drugs |
+| Skin as a systemic clue | Severe cutaneous reactions (SJS/TEN, DRESS), blistering disease, rash patterns |
 
-- **React 18** with TypeScript
-- **Vite** for fast development and optimized builds
-- **Tailwind CSS** for styling
-- **Zustand** for state management
-- **React Router** for navigation
-- **Recharts** for data visualization
-- **Service Workers** for offline capability
+Plus 185 practice questions with explanations, branching cases, spaced-repetition flashcards, a formula sheet with calculators, and a sources page that lists what could not be confirmed in full text.
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 16+ and npm
-
-### Installation
+## Develop
 
 ```bash
-# Install dependencies
-npm install
-
-# Start development server
+npm ci
 npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
+npm run check   # content integrity: every source cited, every tool placed, self-tests of the clinical math
+npm run build   # type-checks, runs the check, then builds
 ```
 
-## Project Structure
+Stack: Vite, React 18, TypeScript, Tailwind, zustand (progress saved in the browser), react-router, vite-plugin-pwa (works offline after the first visit). Deployed on Vercel from `main`.
 
-```
-src/
-├── components/
-│   ├── ui/              # Reusable UI components
-│   ├── layout/          # Layout components (Header, Navigation)
-│   └── modules/         # Module-specific components (Simulators)
-├── pages/               # Page components for each route
-├── data/                # Disease data and content
-├── stores/              # Zustand state management
-├── types/               # TypeScript type definitions
-├── styles/              # Global styles
-└── lib/                 # Utility functions
-```
+## Content layout
 
-## Educational Content
-
-All content is:
-- Evidence-based and aligned with current guidelines
-- Synthetic (no real patient data)
-- For educational purposes only
-- Regularly updated to reflect best practices
-
-## Modules
-
-### Sepsis/SIRS
-- Recognition using qSOFA criteria
-- Early resuscitation protocols
-- Septic shock management
-- Interactive simulator
-
-### DKA/HHS
-- Stepwise treatment approach
-- Potassium management emphasis
-- Complication prevention
-- Real-time treatment simulator
-
-### Autoimmune Diseases
-- SLE, Rheumatoid Arthritis
-- Systemic manifestations
-- Laboratory interpretation
-- Treatment protocols
-
-### Infectious Diseases
-- HIV/AIDS staging
-- Tuberculosis (latent vs active)
-- Meningitis decision trees
-- STI management
-
-### Toxicology
-- Toxidrome recognition
-- Common poisonings
-- Antidote selection
-- Metabolic gap analysis
-
-### Dermatology
-- SJS/TEN warning signs
-- Pemphigus vs bullous pemphigoid
-- Systemic disease clues
-- Emergency recognition
-
-## Contributing
-
-This is an educational project. Contributions should maintain evidence-based accuracy and cite appropriate guidelines.
-
-## License
-
-Educational use only. All content is for learning purposes and should not replace clinical judgment or official medical guidelines.
-
-## Acknowledgments
-
-Built following:
-- Surviving Sepsis Campaign Guidelines
-- ADA Standards for DKA/HHS
-- ACR/EULAR Autoimmune Disease Criteria
-- CDC/IDSA Infectious Disease Guidelines
-- Toxicology consensus guidelines
+- `src/content/domains/*.ts`: sources, topics, questions, flashcards and cases per pillar
+- `src/components/tools/*.tsx`: interactive tools, keyed by id
+- `src/components/engines/`: simulators and generated tracings
+- `src/lib/clinical/`: the clinical math, each file with self-tests run by `npm run check`

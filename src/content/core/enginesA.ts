@@ -1,0 +1,36 @@
+import type { Source } from '../types';
+
+/** Sources for the three flagship engines (septic shock, DKA/HHS, acid-base). */
+export const SOURCES: Source[] = [
+  { id: 'ea-ssc-2026', label: 'SSC adults 2026: Prescott HC et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock in adults 2026. Crit Care Med', year: 2026, url: 'https://doi.org/10.1097/CCM.0000000000007075', note: 'read via the SCCM recommendation summary and secondary summaries; full text not accessible' },
+  { id: 'ea-ssc-2021', label: 'SSC adults 2021: Evans L et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2021. Intensive Care Med 2021;47:1181-1247', year: 2021, url: 'https://doi.org/10.1007/s00134-021-06506-y' },
+  { id: 'ea-ssc-peds-2026', label: 'SSC children 2026: Weiss SL et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children 2026 (executive summary). Pediatr Crit Care Med', year: 2026, url: 'https://doi.org/10.1097/PCC.0000000000003927', note: 'executive summary (accepted manuscript)' },
+  { id: 'ea-ssc-peds-2020', label: 'SSC children 2020: Weiss SL et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children. Pediatr Crit Care Med 2020;21:e52-e106', year: 2020, url: 'https://doi.org/10.1097/PCC.0000000000002198', note: 'abstract; superseded by 2026' },
+  { id: 'ea-sepsis3', label: 'Sepsis-3: Singer M et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA 2016;315:801-810', year: 2016, url: 'https://doi.org/10.1001/jama.2016.0287' },
+  { id: 'ea-phoenix', label: 'Phoenix criteria: Schlapbach LJ et al. International consensus criteria for pediatric sepsis and septic shock. JAMA 2024;331:665-674', year: 2024, url: 'https://doi.org/10.1001/jama.2024.0179' },
+  { id: 'ea-hour1', label: 'Hour-1 bundle: Levy MM, Evans LE, Rhodes A. The Surviving Sepsis Campaign Bundle: 2018 update. Crit Care Med 2018;46:997-1000', year: 2018, url: 'https://doi.org/10.1097/CCM.0000000000003119', note: 'bundle figure read in an open-access repository copy' },
+  { id: 'ea-ada-2024', label: 'ADA/EASD/JBDS/AACE/DTS 2024: Umpierrez GE et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care 2024;47:1257-1275', year: 2024, url: 'https://doi.org/10.2337/dci24-0032', note: 'full text read in the simultaneous Diabetologia publication; Figure 2 criteria via a secondary summary' },
+  { id: 'ea-ispad-2022', label: 'ISPAD 2022: Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2022: diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes 2022;23:835-856', year: 2022, url: 'https://doi.org/10.1111/pedi.13406', note: 'read in the official ISPAD Spanish and Portuguese translations' },
+  { id: 'ea-ispad-2026', label: 'ISPAD 2026: Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2026: diabetic ketoacidosis and hyperglycemic hyperosmolar state. Horm Res Paediatr 2026', year: 2026, url: 'https://pubmed.ncbi.nlm.nih.gov/43131056/', note: 'abstract only' },
+  { id: 'ea-berend-2014', label: 'Berend 2014: Berend K, de Vries APJ, Gans ROB. Physiological approach to assessment of acid-base disturbances. N Engl J Med 2014;371:1434-1445', year: 2014, url: 'https://doi.org/10.1056/NEJMra1003327', note: 'full text not accessible; rules cross-checked in Merck Manual and Kidney360' },
+  { id: 'ea-merck-ab', label: 'Merck Manual: Primary changes and compensations in simple acid-base disorders (table). Merck Manual Professional Edition', year: 2025, url: 'https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders' },
+  { id: 'ea-kidney360', label: 'Kidney360 2022: Yee J, Frinak S, Mohiuddin N, Uduman J. Fundamentals of arterial blood gas interpretation. Kidney360 2022;3:1458-1466', year: 2022, url: 'https://doi.org/10.34067/KID.0008102021' },
+  { id: 'ea-winters-1967', label: "Winter's formula: Albert MS, Dell RB, Winters RW. Quantitative displacement of acid-base equilibrium in metabolic acidosis. Ann Intern Med 1967;66:312-322", year: 1967, url: 'https://doi.org/10.7326/0003-4819-66-2-312', note: 'formula confirmed via Merck Manual' },
+  { id: 'ea-figge-1998', label: 'Figge 1998: Figge J, Jabor A, Kazda A, Fencl V. Anion gap and hypoalbuminemia. Crit Care Med 1998;26:1807-1810', year: 1998, url: 'https://doi.org/10.1097/00003246-199811000-00019', note: 'abstract' },
+  { id: 'ea-wrenn-1990', label: 'Delta gap: Wrenn K. The delta (delta) gap: an approach to mixed acid-base disorders. Ann Emerg Med 1990;19:1310-1313', year: 1990, url: 'https://doi.org/10.1016/s0196-0644(05)82292-9', note: 'ratio bands via LITFL summary' },
+  { id: 'ea-purssell-2001', label: 'Ethanol/3.7: Purssell RA et al. Derivation and validation of a formula to calculate the contribution of ethanol to the osmolal gap. Ann Emerg Med 2001;38:653-659', year: 2001, url: 'https://doi.org/10.1067/mem.2001.119455' },
+  { id: 'ea-lynd-2008', label: 'Osmolal gap: Lynd LD et al. An evaluation of the osmole gap as a screening test for toxic alcohol poisoning. BMC Emerg Med 2008;8:5', year: 2008, url: 'https://doi.org/10.1186/1471-227X-8-5' },
+  { id: 'ea-kraut-2008', label: 'Toxic alcohols: Kraut JA, Kurtz I. Toxic alcohol ingestions: clinical features, diagnosis, and management. Clin J Am Soc Nephrol 2008;3:208-225', year: 2008, url: 'https://doi.org/10.2215/CJN.03220807', note: 'abstract' },
+];
+
+export const NOT_CONFIRMED: string[] = [
+  'Shock sim: SSC adults 2026 full text not accessible. Read via the SCCM summary. The hydrocortisone dose (200 mg/day) and its trigger (norepinephrine ≥0.25 µg/kg/min ≥4 h) and vasopressin 0.03 U/min come from the 2021 guideline text.',
+  'Shock sim: SSC children 2026 read as executive summary only. Neither 2020 nor 2026 gives a MAP target for children; the sim uses Phoenix MAP >48 mm Hg (age 5–<12 y) as the hypotension cut-off.',
+  "Shock sim: grading windows 'vasopressor within 1 h of persistent hypotension', 'MAP at target by 2 h' and 'repeat lactate within 4 h' are app conventions, not guideline numbers.",
+  'Shock sim and DKA engine: every modeled vital sign, lactate, glucose, ketone, potassium and fluid response is an illustrative model, not trial data.',
+  'DKA engine: ADA 2024 Figure 2 diagnostic criteria read via a secondary summary; the body text was read in the Diabetologia copy.',
+  'DKA engine: ISPAD 2022 read in the official Spanish and Portuguese translations. Body text defers insulin at K <3.5 mmol/L; a summary box says <3.0. The engine uses 3.5.',
+  'DKA engine: ISPAD 2026 (published December 2026) read as abstract only; pediatric numbers stay on ISPAD 2022 until the full text is checked.',
+  'Acid-base: Berend 2014 full text not accessible; compensation rules checked in Merck Manual and Kidney360 2022. Delta-ratio bands (<0.4, 0.4–0.8, 0.8–2, >2) via a secondary summary.',
+  'Acid-base map: bands are computed from the sourced compensation rules (with ±1–2 margins), not copied from a published nomogram.',
+];
