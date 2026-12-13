@@ -250,15 +250,15 @@ const ANTIDOTES: AntidoteCard[] = [
   { toxin: 'Diphenhydramine, benztropine, jimson weed', antidote: 'Physostigmine', adult: '2 mg IV at no more than 1 mg/min', peds: '0.02 mg/kg at no more than 0.5 mg/min, repeated to a maximum of 2 mg', trigger: 'Antimuscarinic delirium with a narrow QRS', caution: 'Barred when the ECG shows sodium-channel blockade: asystole has followed its use in tricyclic poisoning. Keep atropine at the bedside.', src: ['tx-physostigmine', 'tx-pentel-1980'] },
   { toxin: 'Organophosphate or carbamate pesticide', antidote: 'Atropine, then pralidoxime', adult: 'Atropine 1-3 mg IV doubled every 5 min; pralidoxime 1-2 g over 15-30 min', peds: 'Atropine 0.02 mg/kg doubled every 5 min; pralidoxime 20-50 mg/kg then 10-20 mg/kg/h', trigger: 'Bronchorrhoea and wheeze — a wet chest, not the pupil size', caution: 'The endpoint is a clear chest, heart rate above 80/min and systolic above 80 mmHg. Watch for the intermediate syndrome at 24-96 h.', src: ['tx-eddleston-2008', 'tx-protopam', 'tx-epa-op'] },
   { toxin: 'Opioid', antidote: 'Naloxone', adult: '0.4-2 mg IV, repeated every 2-3 min', peds: '0.01 mg/kg, then 0.1 mg/kg if there is no response', trigger: 'Hypoventilation, not sedation alone', caution: 'Titrate to breathing. Re-sedation follows when naloxone wears off before the opioid.', src: ['tx-naloxone'] },
-  { toxin: 'Benzodiazepine, isolated and iatrogenic', antidote: 'Flumazenil', adult: '0.2 mg over 30 s, then 0.3 mg, then 0.5 mg at 1-min intervals; most respond to 1-3 mg', peds: 'Not a routine overdose antidote; discuss with a poison centre', trigger: 'Reversal of procedural sedation in a patient not on chronic benzodiazepines', caution: 'Contraindicated with signs of serious cyclic antidepressant overdose, or when the benzodiazepine treats status epilepticus or raised intracranial pressure.', src: ['tx-flumazenil'] },
-  { toxin: 'Cyanide, smoke inhalation', antidote: 'Hydroxocobalamin', adult: '5 g IV over 15 min, a second 5 g if needed', peds: '70 mg/kg is used outside the United States; US paediatric use is not established', trigger: 'Fire exposure with a high lactate and shock', caution: 'Stains skin and urine red and interferes with colorimetric assays.', src: ['tx-cyanokit'] },
-  { toxin: 'Benzocaine, dapsone, nitrites', antidote: 'Methylene blue', adult: '1 mg/kg IV over 5-30 min, repeatable once at 1 h, maximum two doses', peds: '1 mg/kg, same limits', trigger: 'Methaemoglobinaemia: cyanosis with a saturation gap that oxygen does not fix', caution: 'Contraindicated in G6PD deficiency, and boxed for serotonin syndrome with serotonergic drugs.', src: ['tx-provayblue'] },
-  { toxin: 'Sulfonylurea', antidote: 'Octreotide, with dextrose', adult: '50 µg subcutaneously or IV, then three further 50 µg doses every 6 h', peds: '1-1.5 µg/kg, then 2-3 doses 6 h apart', trigger: 'Recurrent hypoglycaemia after dextrose alone', caution: 'Dextrose alone provokes more insulin release; octreotide shuts it off.', src: ['tx-octreotide-2012'] },
+  { toxin: 'Benzodiazepine, isolated and iatrogenic', antidote: 'Flumazenil', adult: '0.2 mg over 30 s, then 0.3 mg, then 0.5 mg at 1-min intervals; most respond to 1-3 mg', peds: 'Not a routine overdose antidote; discuss with a poison center', trigger: 'Reversal of procedural sedation in a patient not on chronic benzodiazepines', caution: 'Contraindicated with signs of serious cyclic antidepressant overdose, or when the benzodiazepine treats status epilepticus or raised intracranial pressure.', src: ['tx-flumazenil'] },
+  { toxin: 'Cyanide, smoke inhalation', antidote: 'Hydroxocobalamin', adult: '5 g IV over 15 min, a second 5 g if needed', peds: '70 mg/kg is used outside the United States; US pediatric use is not established', trigger: 'Fire exposure with a high lactate and shock', caution: 'Stains skin and urine red and interferes with colorimetric assays.', src: ['tx-cyanokit'] },
+  { toxin: 'Benzocaine, dapsone, nitrites', antidote: 'Methylene blue', adult: '1 mg/kg IV over 5-30 min, repeatable once at 1 h, maximum two doses', peds: '1 mg/kg, same limits', trigger: 'Methemoglobinemia: cyanosis with a saturation gap that oxygen does not fix', caution: 'Contraindicated in G6PD deficiency, and boxed for serotonin syndrome with serotonergic drugs.', src: ['tx-provayblue'] },
+  { toxin: 'Sulfonylurea', antidote: 'Octreotide, with dextrose', adult: '50 µg subcutaneously or IV, then three further 50 µg doses every 6 h', peds: '1-1.5 µg/kg, then 2-3 doses 6 h apart', trigger: 'Recurrent hypoglycemia after dextrose alone', caution: 'Dextrose alone provokes more insulin release; octreotide shuts it off.', src: ['tx-octreotide-2012'] },
   { toxin: 'Iron', antidote: 'Deferoxamine', adult: 'Infusion up to 15 mg/kg/h, maximum 6000 mg in 24 h', peds: 'Same rate ceiling', trigger: 'Shock, acidosis or a high iron level after a large ingestion', caution: 'Infusions beyond 24 h are linked with acute respiratory distress syndrome.', src: ['tx-desferal'] },
-  { toxin: 'Methanol, ethylene glycol', antidote: 'Fomepizole', adult: '15 mg/kg load, then 10 mg/kg every 12 h for four doses, then 15 mg/kg every 12 h', peds: 'Same mg/kg schedule', trigger: 'Suspected ingestion with an osmolal or anion gap, before the confirmatory level', caution: 'Every 4 h during haemodialysis, because fomepizole is dialysable.', src: ['tx-fomepizole'] },
+  { toxin: 'Methanol, ethylene glycol', antidote: 'Fomepizole', adult: '15 mg/kg load, then 10 mg/kg every 12 h for four doses, then 15 mg/kg every 12 h', peds: 'Same mg/kg schedule', trigger: 'Suspected ingestion with an osmolal or anion gap, before the confirmatory level', caution: 'Every 4 h during hemodialysis, because fomepizole is dialyzable.', src: ['tx-fomepizole'] },
   { toxin: 'Digoxin', antidote: 'Digoxin immune Fab', adult: 'Vials = level × kg / 100, or 20 vials empirically for an unknown acute ingestion', peds: '6 vials at 20 kg or more, 1 vial under 20 kg, for chronic toxicity', trigger: 'Life-threatening dysrhythmia, or potassium above 5.5 mEq/L with progressive symptoms', caution: 'Levels rise and stay high after Fab, because the assay measures bound drug.', src: ['tx-digifab'] },
   { toxin: 'Acetaminophen', antidote: 'Acetylcysteine', adult: '150 mg/kg over 1 h, 50 mg/kg over 4 h, 100 mg/kg over 16 h, capped at 100 kg', peds: 'Same mg/kg, with reduced diluent volumes below 40 kg', trigger: 'A level above the treatment line, or a reported ingestion above 200 mg/kg or 10 g', caution: 'Stop only when the drug is under 10 µg/mL, aminotransferases are improving and the INR is under 2.0.', src: ['tx-acetadote', 'tx-dart-2023', 'tx-acmt-2026'] },
-  { toxin: 'Local anaesthetic, bupivacaine', antidote: 'Intravenous lipid emulsion', adult: '1.5 mL/kg of 20% emulsion, then 0.25 mL/kg/min', peds: 'Same mL/kg', trigger: 'Cardiac arrest or life-threatening toxicity, after ACLS has started', caution: 'Not first line for tricyclics, calcium channel blockers or cocaine.', src: ['tx-ile-2016'] },
+  { toxin: 'Local anesthetic, bupivacaine', antidote: 'Intravenous lipid emulsion', adult: '1.5 mL/kg of 20% emulsion, then 0.25 mL/kg/min', peds: 'Same mL/kg', trigger: 'Cardiac arrest or life-threatening toxicity, after ACLS has started', caution: 'Not first line for tricyclics, calcium channel blockers or cocaine.', src: ['tx-ile-2016'] },
 ];
 
 function AntidoteTool() {
@@ -343,11 +343,11 @@ function AntidoteTool() {
 interface Syndrome { id: string; name: string; hue: number; onset: string; drug: string; tone: string; reflex: string; pupils: string; skin: string; bowel: string; treat: string; src: string[] }
 
 const SYNDROMES: Syndrome[] = [
-  { id: 'ss', name: 'Serotonin toxicity', hue: 300, onset: 'Under 12 h from a drug change', drug: 'SSRI, MAOI, linezolid, tramadol', tone: 'Increased, legs worse', reflex: 'Hyperreflexia, clonus', pupils: 'Dilated', skin: 'Sweaty', bowel: 'Loud, diarrhoea', treat: 'Benzodiazepines; cyproheptadine 12 mg then 2 mg every 2 h, maintenance 8 mg every 6 h. Above 41.1 °C sedate, paralyse and intubate. No antipyretics and no restraints.', src: ['tx-hunter-2003', 'tx-boyer-2005'] },
+  { id: 'ss', name: 'Serotonin toxicity', hue: 300, onset: 'Under 12 h from a drug change', drug: 'SSRI, MAOI, linezolid, tramadol', tone: 'Increased, legs worse', reflex: 'Hyperreflexia, clonus', pupils: 'Dilated', skin: 'Sweaty', bowel: 'Loud, diarrhea', treat: 'Benzodiazepines; cyproheptadine 12 mg then 2 mg every 2 h, maintenance 8 mg every 6 h. Above 41.1 °C sedate, paralyse and intubate. No antipyretics and no restraints.', src: ['tx-hunter-2003', 'tx-boyer-2005'] },
   { id: 'nms', name: 'Neuroleptic malignant syndrome', hue: 265, onset: '1-3 days, within 72 h of exposure', drug: 'Dopamine antagonist, or agonist withdrawal', tone: 'Lead-pipe rigidity', reflex: 'Normal or reduced, bradykinesia', pupils: 'Normal', skin: 'Sweaty, pale', bowel: 'Normal or reduced', treat: 'Stop the antagonist, cool, give fluids and benzodiazepines, and watch for rhabdomyolysis. The consensus criteria weight exposure 20, fever 18, rigidity 17 and mental status 13.', src: ['tx-nms-2011', 'tx-boyer-2005'] },
   { id: 'ach', name: 'Anticholinergic', hue: 25, onset: 'Within hours of ingestion', drug: 'Diphenhydramine, benztropine, tricyclic', tone: 'Normal', reflex: 'Normal', pupils: 'Dilated', skin: 'Dry, flushed', bowel: 'Silent, retention', treat: 'Benzodiazepines and cooling; physostigmine 2 mg IV (child 0.02 mg/kg) for delirium when the QRS is narrow.', src: ['tx-physostigmine', 'tx-burns-2000'] },
   { id: 'sym', name: 'Sympathomimetic', hue: 350, onset: 'Minutes to hours', drug: 'Cocaine, amphetamine, cathinone', tone: 'Normal, or agitated rigidity', reflex: 'Normal', pupils: 'Dilated', skin: 'Sweaty', bowel: 'Normal or loud', treat: 'Benzodiazepines, fluids and active cooling. No beta-blocker, labetalol included, in acute cocaine toxicity.', src: ['tx-cocaine-2008'] },
-  { id: 'mh', name: 'Malignant hyperthermia', hue: 140, onset: 'Minutes, during anaesthesia', drug: 'Volatile agent or succinylcholine', tone: 'Masseter spasm, generalised rigidity', reflex: 'Normal', pupils: 'Normal', skin: 'Mottled, sweaty', bowel: 'Normal', treat: 'Stop the trigger; dantrolene (label minimum 1 mg/kg to a cumulative 10 mg/kg, MHAUS advises starting at 2.5 mg/kg), 100% oxygen at 10 L/min, cool to below 38 °C, treat hyperkalaemia and acidosis.', src: ['tx-dantrolene', 'tx-mhaus'] },
+  { id: 'mh', name: 'Malignant hyperthermia', hue: 140, onset: 'Minutes, during anesthesia', drug: 'Volatile agent or succinylcholine', tone: 'Masseter spasm, generalized rigidity', reflex: 'Normal', pupils: 'Normal', skin: 'Mottled, sweaty', bowel: 'Normal', treat: 'Stop the trigger; dantrolene (label minimum 1 mg/kg to a cumulative 10 mg/kg, MHAUS advises starting at 2.5 mg/kg), 100% oxygen at 10 L/min, cool to below 38 °C, treat hyperkalemia and acidosis.', src: ['tx-dantrolene', 'tx-mhaus'] },
 ];
 
 const SYN_ROWS: { k: string; f: (s: Syndrome) => string }[] = [
@@ -525,7 +525,7 @@ function NacTool() {
 
       <div className="mt-3 space-y-2">
         {route === 'three' && kg <= 40 && (
-          <Verdict tone="warn" title="Reduced diluent volume">Below 40 kg the label cuts the volumes — 100/250/500 mL for 21-40 kg, and 3/7/14 mL/kg at 20 kg or less. Unreduced volumes have caused fluid overload, hyponatraemia, seizure and death.</Verdict>
+          <Verdict tone="warn" title="Reduced diluent volume">Below 40 kg the label cuts the volumes — 100/250/500 mL for 21-40 kg, and 3/7/14 mL/kg at 20 kg or less. Unreduced volumes have caused fluid overload, hyponatremia, seizure and death.</Verdict>
         )}
         {route === 'two' && (
           <Verdict tone="info" title="Two bags, the same 300 mg/kg">Anaphylactoid reactions fell from 14% to 5% with the gentler start, and meta-analysis found no hepatotoxicity difference (OR 0.88, 95% CI 0.72-1.08) with fewer reactions (OR 0.24, 95% CI 0.17-0.35). Diluent volumes are in no FDA label.</Verdict>
@@ -537,7 +537,7 @@ function NacTool() {
 
       <div className="mt-3 rounded-xl border p-3">
         <div className="text-sm font-semibold">High-risk ingestion</div>
-        <p className="mt-1 text-sm text-muted-foreground">At least 30 g ingested, or a level above the high-risk line of 300 µg/mL at 4 h. A higher acetylcysteine dose may be warranted with poison centre advice, though no specific dose is recommended and fomepizole was not endorsed. Haemodialysis plus acetylcysteine at 900 µg/mL or more with acidosis or altered consciousness, running acetylcysteine at a minimum of 12.5 mg/kg/h — {Math.round(12.5 * three.dosingWeight).toLocaleString()} mg/h at this dosing weight.</p>
+        <p className="mt-1 text-sm text-muted-foreground">At least 30 g ingested, or a level above the high-risk line of 300 µg/mL at 4 h. A higher acetylcysteine dose may be warranted with poison center advice, though no specific dose is recommended and fomepizole was not endorsed. Hemodialysis plus acetylcysteine at 900 µg/mL or more with acidosis or altered consciousness, running acetylcysteine at a minimum of 12.5 mg/kg/h — {Math.round(12.5 * three.dosingWeight).toLocaleString()} mg/h at this dosing weight.</p>
         <Cite ids={['tx-dart-2023']} className="mt-2" />
       </div>
 
@@ -556,7 +556,7 @@ function NacTool() {
 
 /* ═══════════════════ 5. Salicylate ═══════════════════ */
 
-/** Ionised fraction against pH, with the patient's pH marked: the ion-trapping curve. */
+/** Ionized fraction against pH, with the patient's pH marked: the ion-trapping curve. */
 function IonTrapFigure({ pH }: { pH: number }) {
   const x = (p: number) => 20 + ((p - 2) / 6) * 280;
   const y = (frac: number) => 110 - frac * 85;
@@ -564,14 +564,14 @@ function IonTrapFigure({ pH }: { pH: number }) {
   const frac = salicylateIonizedFraction(pH);
   return (
     <svg viewBox="0 0 320 140" className="h-auto w-full" role="img"
-      aria-label={`At pH ${pH.toFixed(2)}, ${(frac * 100).toFixed(2)} per cent of salicylate is ionised and held outside cells`}>
+      aria-label={`At pH ${pH.toFixed(2)}, ${(frac * 100).toFixed(3)} percent of salicylate is ionized and held outside cells`}>
       <line x1="20" y1="110" x2="300" y2="110" stroke="currentColor" strokeOpacity=".3" />
       <line x1="20" y1="25" x2="20" y2="110" stroke="currentColor" strokeOpacity=".3" />
       <polyline points={pts} fill="none" stroke={hsl(200, 70, 50)} strokeWidth="2" />
       <line x1={x(7.4)} y1="25" x2={x(7.4)} y2="110" stroke="currentColor" strokeOpacity=".2" strokeDasharray="3 3" />
       <text x={x(7.4) - 28} y="22" className="fill-current text-[8px] opacity-60">pH 7.4</text>
       <circle cx={x(pH)} cy={y(frac)} r="4.5" fill={hsl(350, 75, 50)} />
-      <text x={Math.min(x(pH) + 7, 230)} y={Math.max(y(frac) - 6, 20)} className="fill-current text-[9px] font-semibold">{(frac * 100).toFixed(2)}% ionised</text>
+      <text x={Math.min(x(pH) + 7, 230)} y={Math.max(y(frac) - 6, 20)} className="fill-current text-[9px] font-semibold">{(frac * 100).toFixed(3)}% ionized</text>
       <text x="20" y="126" className="fill-current text-[8px] opacity-70">pH 2</text>
       <text x="284" y="126" className="fill-current text-[8px] opacity-70">pH 8</text>
       <text x="24" y="34" className="fill-current text-[8px] opacity-70">charged: held out of cells and in urine</text>
@@ -603,7 +603,7 @@ function SalicylateTool() {
   };
 
   return (
-    <Frame id="salicylate" title="Salicylate: dialyse or alkalinise?" sub="EXTRIP criteria, then the alkalinisation plan" src={['tx-extrip-sal', 'tx-urinealk', 'tx-padis-sal']}>
+    <Frame id="salicylate" title="Salicylate: dialyze or alkalinize?" sub="EXTRIP criteria, then the alkalinization plan" src={['tx-extrip-sal', 'tx-urinealk', 'tx-padis-sal']}>
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="space-y-2">
           <Segmented value={units} label="Level units" onChange={switchUnits} options={[{ v: 'mgdl', l: 'mg/dL' }, { v: 'mmol', l: 'mmol/L' }]} />
@@ -614,7 +614,7 @@ function SalicylateTool() {
         <div className="space-y-2">
           <Toggle label="Impaired kidney function" on={kidney} onChange={setKidney} hint="eGFR under 45, or AKI stage 2-3" />
           <Toggle label="Altered mental status" on={mental} onChange={setMental} />
-          <Toggle label="New hypoxaemia needing oxygen" on={hypoxemia} onChange={setHypoxemia} />
+          <Toggle label="New hypoxemia needing oxygen" on={hypoxemia} onChange={setHypoxemia} />
           <Toggle label="Standard therapy has failed" on={failed} onChange={setFailed} />
           <Toggle label="Volume depleted" on={depleted} onChange={setDepleted} hint="Changes what comes first, not the dialysis verdict" />
         </div>
@@ -623,8 +623,8 @@ function SalicylateTool() {
       <div className="mt-3">
         <Verdict tone={tone} title={title}>
           {v.verdict === 'not-indicated'
-            ? 'Alkalinise, replace potassium and repeat the level and the gas. The dialysis triggers are mental status, new hypoxaemia, failed therapy, the level and the pH.'
-            : 'Call nephrology now and keep the bicarbonate infusion running until the circuit starts. Intermittent haemodialysis is the preferred modality.'}
+            ? 'Alkalinize, replace potassium and repeat the level and the gas. The dialysis triggers are mental status, new hypoxemia, failed therapy, the level and the pH.'
+            : 'Call nephrology now and keep the bicarbonate infusion running until the circuit starts. Intermittent hemodialysis is the preferred modality.'}
         </Verdict>
       </div>
 
@@ -638,14 +638,14 @@ function SalicylateTool() {
       </ul>
 
       <div className="mt-3 rounded-xl bg-muted/40 p-2"><IonTrapFigure pH={pH} /></div>
-      <p className="mt-1 text-xs text-muted-foreground">Salicylic acid has a pKa near 3, so at blood pH nearly all of it is charged. Every fall in pH multiplies the uncharged fraction that crosses into the brain, which is why acidaemia — and a ventilator set too slow — are so dangerous.</p>
+      <p className="mt-1 text-xs text-muted-foreground">Salicylic acid has a pKa near 3, so at blood pH nearly all of it is charged. Every fall in pH multiplies the uncharged fraction that crosses into the brain, which is why acidemia — and a ventilator set too slow — are so dangerous.</p>
 
       <div className="mt-3 rounded-xl border p-3">
-        <div className="text-sm font-semibold">Alkalinisation plan</div>
+        <div className="text-sm font-semibold">Alkalinization plan</div>
         <ol className="mt-1 list-decimal space-y-1 pl-5 text-sm">
-          {depleted && <li>Replace volume first: alkalinisation fails in a dry, oliguric patient, and established or incipient renal failure is a contraindication.</li>}
+          {depleted && <li>Replace volume first: alkalinization fails in a dry, oliguric patient, and established or incipient renal failure is a contraindication.</li>}
           <li>150 mmol of 8.4% bicarbonate in 850 mL of 5% dextrose at twice maintenance — an institutional recipe, since no guideline gives numbers.</li>
-          <li>Replace potassium and hold it at 4.0-5.0 mmol/L: hypokalaemia is the commonest complication and defeats alkalinisation.</li>
+          <li>Replace potassium and hold it at 4.0-5.0 mmol/L: hypokalemia is the commonest complication and defeats alkalinization.</li>
           <li>Give dextrose for altered mental status even when the bedside glucose is normal.</li>
         </ol>
         <div className="mt-2 grid grid-cols-3 gap-2">
@@ -749,7 +749,7 @@ const PATHWAYS: Pathway[] = [
   {
     id: 'meoh', name: 'Methanol', hue: 300, parent: 'Methanol',
     steps: [{ enzyme: 'Alcohol dehydrogenase', to: 'Formaldehyde' }, { enzyme: 'Formaldehyde dehydrogenase', to: 'Formic acid' }],
-    organ: 'Formate inhibits cytochrome oxidase, drives the acidosis and is the prime cause of ocular toxicity, and acidaemia pushes it into cells. Methanol peaks at 30-60 min, then a latent period of about 12-24 h precedes acidosis and visual failure.',
+    organ: 'Formate inhibits cytochrome oxidase, drives the acidosis and is the prime cause of ocular toxicity, and acidemia pushes it into cells. Methanol peaks at 30-60 min, then a latent period of about 12-24 h precedes acidosis and visual failure.',
     dialysis: 'Coma, seizures, new visual deficits, pH 7.15 or less, persistent acidosis despite antidote, or an anion gap above 24 mmol/L; or above 700 mg/L on fomepizole, 600 mg/L on ethanol, 500 mg/L with no blocker. Stop below 200 mg/L.',
     cofactor: 'Folinic acid intravenously, to speed formate breakdown.',
     src: ['tx-aact-methanol', 'tx-extrip-meoh'],
@@ -757,7 +757,7 @@ const PATHWAYS: Pathway[] = [
   {
     id: 'eg', name: 'Ethylene glycol', hue: 200, parent: 'Ethylene glycol',
     steps: [{ enzyme: 'Alcohol dehydrogenase', to: 'Glycolaldehyde' }, { enzyme: 'Aldehyde dehydrogenase', to: 'Glycolate' }, { enzyme: 'Glycolate oxidase (rate-limiting)', to: 'Glyoxylate, then oxalate' }],
-    organ: 'Glycolate drives the acidaemia. Calcium oxalate deposition causes acute kidney injury and neurologic complications, with hypocalcaemia and envelope-shaped urinary crystals.',
+    organ: 'Glycolate drives the acidemia. Calcium oxalate deposition causes acute kidney injury and neurologic complications, with hypocalcemia and envelope-shaped urinary crystals.',
     dialysis: 'Coma, seizures or acute kidney injury; glycolate above 12 mmol/L or an anion gap above 27 mmol/L; on ethanol, ethylene glycol above 50 mmol/L or an osmol gap above 50. Stop once the anion gap is below 18 mmol/L.',
     cofactor: 'Thiamine and pyridoxine, to shunt glyoxylate away from oxalate — clinical utility never determined.',
     src: ['tx-extrip-eg'],
@@ -765,7 +765,7 @@ const PATHWAYS: Pathway[] = [
   {
     id: 'ipa', name: 'Isopropanol', hue: 140, parent: 'Isopropanol',
     steps: [{ enzyme: 'Alcohol dehydrogenase', to: 'Acetone' }],
-    organ: 'Acetone is a ketone, not an acid: expect sedation and respiratory depression with an osmolal gap, ketonaemia and ketonuria, and a normal bicarbonate. Half-life 2.5-8 h for isopropanol and 7.7-27 h for acetone.',
+    organ: 'Acetone is a ketone, not an acid: expect sedation and respiratory depression with an osmolal gap, ketonemia and ketonuria, and a normal bicarbonate. Half-life 2.5-8 h for isopropanol and 7.7-27 h for acetone.',
     dialysis: 'Removes both isopropanol and acetone, but is reserved for very severe poisoning; care is otherwise supportive.',
     cofactor: 'None. Blocking alcohol dehydrogenase only prolongs the sedation, because the metabolite is not the poison.',
     src: ['tx-isopropanol-2014'],
@@ -826,7 +826,7 @@ function AlcoholPathTool() {
           <Verdict tone={p.id === 'ipa' ? 'warn' : 'ok'} title={p.id === 'ipa' ? 'Blocking does not help here' : 'Pathway blocked at the first step'}>
             {p.id === 'ipa'
               ? 'Acetone is not an acid, so there is nothing to prevent: blocking only prolongs the sedation.'
-              : 'Nothing downstream is made, so the parent alcohol leaves by the kidney or the dialyser instead. Fomepizole is dialysable, so give it every 4 h while the circuit runs, and continue until the alcohol is under 20 mg/dL with a normal pH and no symptoms.'}
+              : 'Nothing downstream is made, so the parent alcohol leaves by the kidney or the dialyzer instead. Fomepizole is dialyzable, so give it every 4 h while the circuit runs, and continue until the alcohol is under 20 mg/dL with a normal pH and no symptoms.'}
           </Verdict>
         )}
         {cofactor && <Verdict tone="info" title="Cofactor">{p.cofactor}</Verdict>}
@@ -979,7 +979,7 @@ function DigifabTool() {
         <Verdict tone={kHigh ? 'stop' : 'ok'} title={`Potassium ${k.toFixed(1)} mmol/L — ${kHigh ? 'above' : 'below'} the Fab threshold for ${who === 'adult' ? 'an adult' : 'a child'}`}>
           {kHigh
             ? 'In acute poisoning this is an indication for Fab rather than a problem to treat with insulin and calcium alone: the potassium falls as the pump is freed.'
-            : 'Watch it after Fab, because potassium shifts back into cells and hypokalaemia can follow. In chronic toxicity the potassium is often low already, from diuretics.'}
+            : 'Watch it after Fab, because potassium shifts back into cells and hypokalemia can follow. In chronic toxicity the potassium is often low already, from diuretics.'}
         </Verdict>
       </div>
 
@@ -1027,7 +1027,7 @@ function CcbBbTool() {
         <Stat label="Ceiling, 10 U/kg/h" value={`${hdi.maxUPerH} U/h`} tone={hsl(35, 80, 45)} />
         <Stat label="Dextrose cover" value={`${hdi.dextroseGPerH} g/h`} />
       </div>
-      <p className="mt-1 text-xs text-muted-foreground">Dextrose is shown at 0.5 g/kg/h as a starting estimate; titrate it to euglycaemia. Potassium falls as insulin drives it into cells, so replace it and check often — the consensus sets no numeric threshold.</p>
+      <p className="mt-1 text-xs text-muted-foreground">Dextrose is shown at 0.5 g/kg/h as a starting estimate; titrate it to euglycemia. Potassium falls as insulin drives it into cells, so replace it and check often — the consensus sets no numeric threshold.</p>
 
       <div className="mt-3">
         <div className="mb-1.5 text-sm font-semibold">Build the plan</div>

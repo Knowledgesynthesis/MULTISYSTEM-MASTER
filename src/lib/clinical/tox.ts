@@ -121,7 +121,7 @@ export const anionGap = (na: number, cl: number, hco3: number) => na - cl - hco3
 
 /**
  * Teaching model of the osmolal-gap / anion-gap crossover: the parent alcohol (an osmole) is
- * metabolised to acid (an unmeasured anion), so the two gaps trade places over time.
+ * metabolized to acid (an unmeasured anion), so the two gaps trade places over time.
  */
 export function alcoholGapCourse(hours: number, startOsmGap: number, halfLifeH = 8): { osmGap: number; anionGap: number } {
   const remaining = Math.pow(2, -Math.max(hours, 0) / halfLifeH);

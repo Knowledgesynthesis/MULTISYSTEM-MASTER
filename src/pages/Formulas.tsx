@@ -11,7 +11,7 @@ const GROUPS: { title: string; src: string[]; items: F[] }[] = [
     items: [
       { name: 'Anion gap', formula: 'AG = Na − (Cl + HCO₃)', example: 'Na 138, Cl 100, HCO₃ 10 → 28', note: 'The normal range depends on the analyzer; know your lab’s.' },
       { name: 'Albumin-corrected AG', formula: 'AGc = AG + 2.5 × (4 − albumin g/dL)', example: 'AG 12, albumin 2.0 → 17', note: 'Each 1 g/dL fall in albumin hides about 2.5 mEq/L of gap.' },
-      { name: 'Delta ratio', formula: 'ΔAG / ΔHCO₃ = (AG − 12) / (24 − HCO₃)', example: 'AG 28, HCO₃ 10 → 16 / 14 ≈ 1.1 (pure HAGMA)', note: '<0.4 normal-gap acidosis; 0.4–0.8 mixed; 1–2 pure HAGMA; >2 added metabolic alkalosis or chronic respiratory acidosis.' },
+      { name: 'Delta ratio', formula: 'ΔAG / ΔHCO₃ = (AG − 12) / (24 − HCO₃)', example: 'AG 28, HCO₃ 10 → 16 / 14 ≈ 1.1 (pure HAGMA)', note: '<0.4 normal-gap acidosis; 0.4–0.8 mixed HAGMA and normal-gap; 0.8–2 pure HAGMA; >2 added metabolic alkalosis or chronic respiratory acidosis.' },
       { name: 'Winter’s formula', formula: 'expected PaCO₂ = 1.5 × HCO₃ + 8 ± 2', example: 'HCO₃ 10 → 21–25 mmHg; PaCO₂ 32 means an added respiratory acidosis' },
       { name: 'Metabolic alkalosis', formula: 'PaCO₂ rises ≈ 0.7 per 1 mEq/L rise in HCO₃', example: 'HCO₃ 34 (+10) → PaCO₂ ≈ 47', note: 'Compensation rarely pushes PaCO₂ above 55.' },
       { name: 'Respiratory acidosis', formula: 'HCO₃ rises 1 (acute) or 3.5 (chronic) per 10 mmHg PaCO₂ rise', example: 'PaCO₂ 60 chronic → HCO₃ ≈ 31' },
